@@ -145,6 +145,7 @@ function saveCart() {
 }
 
 // نمایش محصولات
+
 function renderProducts() {
     const filtered = products.filter(product => {
         const matchesCategory =
@@ -165,6 +166,7 @@ function renderProducts() {
                 src="${product.image}"
                 alt="${product.name}"
                 loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x400/eaf0ff/263c70?text=Product';"
             >
 
             <div class="product-info">
@@ -173,10 +175,7 @@ function renderProducts() {
                 </span>
 
                 <h3>${product.name}</h3>
-
-                <p class="product-description">
-                    ${product.description}
-                </p>
+                <p class="product-description">${product.description}</p>
 
                 <div class="product-price">
                     ${formatPrice(product.price)} تومان
@@ -184,8 +183,21 @@ function renderProducts() {
 
                 <div class="product-actions">
                     <button class="add-button"
-                        data-action="add"
-                        data-id="${product.id}">
+                        data-action="add" data-id="${product.id}">
+                        افزودن به سبد
+                    </button>
+
+                    <button class="detail-button"
+                        data-action="detail" data-id="${product.id}">
+                        جزئیات
+                    </button>
+                </div>
+            </div>
+        </article>
+    `).join("");
+
+    emptyMessage.hidden = filtered.length !== 0;
+}
                         افزودن به سبد
                     </button>
 
