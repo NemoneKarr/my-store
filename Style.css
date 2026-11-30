@@ -679,3 +679,27 @@ footer p, footer a {
     }
   }
       
+
+.cart-product-image {
+    width: 75px;
+    height: 75px;
+    object-fit: cover;
+    border-radius: 12px;
+    background: #edf2ff;
+}
+
+.cart-subtotal {
+    font-weight: 800;
+    color: #3867ed;
+}
+
+.cart-item {
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.product-image {
+    display: block;
+    object-fit: cover;
+    background: #edf2ff;
+}
