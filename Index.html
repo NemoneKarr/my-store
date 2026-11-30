@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101d36">
+    <meta name="description" content="فروشگاه اینترنتی مدرن">
+    <title>نوا شاپ | فروشگاه اینترنتی</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a class="logo" href="#">
+        <span class="logo-icon">N</span>
+        <span>نوا<span class="blue">شاپ</span></span>
+    </a>
+
+    <nav class="nav">
+        <a href="#">خانه</a>
+        <a href="#products">محصولات</a>
+        <a href="#about">درباره ما</a>
+    </nav>
+
+    <button class="cart-header" id="cart-toggle">
+        🛒 سبد خرید
+        <span id="cart-count">۰</span>
+    </button>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <span class="eyebrow">به دنیای خرید آنلاین خوش آمدید</span>
+            <h1>انتخاب هوشمندانه،<br><span>خرید لذت‌بخش</span></h1>
+            <p>جدیدترین محصولات دیجیتال و لوازم جانبی را با ما کشف کنید.</p>
+            <a href="#products" class="hero-button">مشاهده محصولات ←</a>
+        </div>
+
+        <div class="hero-art">
+            <div class="hero-circle"></div>
+            <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=700"
+                 alt="محصولات دیجیتال">
+            <div class="hero-tag">کیفیت و زیبایی ✨</div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div>🚚 <span>ارسال سریع</span></div>
+        <div>⭐ <span>محصولات منتخب</span></div>
+        <div>🔒 <span>خرید امن در نسخه نهایی</span></div>
+        <div>💬 <span>پشتیبانی مشتریان</span></div>
+    </section>
+
+    <section class="products-section" id="products">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">انتخاب با سلیقه تو</span>
+                <h2>محصولات فروشگاه</h2>
+                <p>محصول مورد علاقه‌ات را پیدا کن.</p>
+            </div>
+        </div>
+
+        <div class="search-box">
+            <span>⌕</span>
+            <input id="search-input" type="search"
+                   placeholder="جست‌وجوی محصول...">
+        </div>
+
+        <div class="categories" id="categories">
+            <button class="category active" data-category="all">همه محصولات</button>
+            <button class="category" data-category="audio">هدفون و صدا</button>
+            <button class="category" data-category="watch">ساعت</button>
+            <button class="category" data-category="computer">لوازم کامپیوتر</button>
+            <button class="category" data-category="accessory">لوازم جانبی</button>
+        </div>
+
+        <div class="products-grid" id="products-grid"></div>
+
+        <p class="empty-message" id="empty-message" hidden>
+            محصولی با این مشخصات پیدا نشد.
+        </p>
+    </section>
+
+    <section class="cart-section" id="cart">
+        <div class="cart-title">
+            <h2>🛒 سبد خرید شما</h2>
+            <button id="clear-cart" class="text-button">خالی کردن سبد</button>
+        </div>
+
+        <div id="cart-items"></div>
+
+        <div id="empty-cart" class="empty-cart">
+            سبد خریدت هنوز خالیه! 😊
+        </div>
+
+        <div class="cart-summary">
+            <span>مجموع مبلغ:</span>
+            <strong id="cart-total">۰ تومان</strong>
+        </div>
+
+        <button id="checkout-button" class="checkout-button">
+            ثبت سفارش آزمایشی
+        </button>
+        <p class="demo-note">
+            این فروشگاه نسخه آزمایشی است و پرداخت واقعی انجام نمی‌دهد.
+        </p>
+    </section>
+
+    <section class="about" id="about">
+        <h2>درباره نوا شاپ</h2>
+        <p>
+            ما اینجا هستیم تا تجربه خریدی ساده، زیبا و لذت‌بخش
+            برای شما بسازیم.
+        </p>
+    </section>
+</main>
+
+<footer>
+    <div class="logo footer-logo">N نوا<span class="blue">شاپ</span></div>
+    <p>تمام حقوق محفوظ است © ۲۰۲۶</p>
+    <a href="#products">بازگشت به محصولات ↑</a>
+</footer>
+
+<dialog id="product-dialog" class="product-dialog">
+    <button id="close-dialog" class="close-dialog" aria-label="بستن">×</button>
+    <div id="dialog-content"></div>
+</dialog>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+      </html>
+          
